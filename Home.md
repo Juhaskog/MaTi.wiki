@@ -11,7 +11,7 @@ Virtuaalikone käyttää VMwaren NAT-verkkoa. Sen rakenne on seuraava:
 
 ![Kuva verkko kaaviosta](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/VM-Ware-verkot.png)
 
-> :warning:  NAT-verkon verkko-osoite arvotaan VMwaren asennuksen yhteydessä.Jos haluat käyttää samoja osoitteita,muuta kotikoneesi NAT-verkon osoite verkkoeditorissa.
+> :warning:  NAT-verkon verkko-osoite arvotaan VMwaren asennuksen yhteydessä.Jos haluat käyttää samoja osoitteita,muuta kotikoneesi NAT-verkon osoite verkkoeditorissa. ![Verkkoeditor](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/VM-Ware-verkot.png)
 
 ## Windows-asetukset
 | Asetus | Arvo |
