@@ -31,6 +31,9 @@ Valitaan Typical asennus.
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus4.png)
 
+1.Paina Install
+
+
 Koodilohko
 ```
 
