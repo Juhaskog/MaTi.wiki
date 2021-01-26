@@ -12,6 +12,7 @@ Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
 ![WinSCP asennus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus1.png)
 
 1. Paina hiiren 2 nappia 
+
 2. Valitse avaa kansiossa
 
 ## Asennus 
@@ -19,6 +20,7 @@ Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
 ![asennus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus2.png)
 
 1.Valitse ohjelma ja paina hiiren kakkosnäppäintä
+
 2.Valitse: Run as administrator
 
 ## Asennuksen valinta 
@@ -52,13 +54,22 @@ Valitaan Typical asennus.
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP_eUzEuA6WKd.png)
 
-1.Valitse palvelin FTP
+| Asetus | Arvo |
+|---|---|
+1.Protocol | FTP
+2.Hostname | itftp.raisioakk.fi
+3.user name| 
+4.Password | 
 
-2.Kirjoita Host osoite `itftp.raisioakk.fi`
+## FTP käyttöliittymä
 
-3.Kirjoita user nimi : 
+![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
-4.Kirjoita salasana
+
+
+
+
+
 
 Koodilohko
 ```
