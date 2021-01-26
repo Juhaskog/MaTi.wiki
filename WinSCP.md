@@ -48,8 +48,14 @@ Valitaan Typical asennus.
 
 1.Paina Finish
 
-## 
+## WinSCP sisäänkirjautuminen
 
+![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP_eUzEuA6WKd.png)
+
+1.Valitse palvelin FTP
+2.Kirjoita Host osoite `itftp.raisioakk.fi`
+3.Kirjoita user nimi : 
+4.Kirjoita salasana
 
 Koodilohko
 ```
