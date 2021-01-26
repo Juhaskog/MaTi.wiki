@@ -77,13 +77,13 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
-**1.**
+**1.** **Istunnon nimi**
 
-**2.**
+**2.** **Valikko**
 
-**3.**
+**3.** **Tiedoston siirto asetukset**
 
-**4.**
+**4.** **Istunto valikko**
 
 **5.** **Omat tiedostot**
 
