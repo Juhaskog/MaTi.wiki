@@ -69,7 +69,7 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 |---|---|
 | 1 Protocol | FTP
 | 2 Hostname | itftp.raisioakk.fi
-| 3 user name| 
+| 3 User name| 
 | 4 Password | 
 
 ## FTP käyttöliittymä
