@@ -1,6 +1,15 @@
-# WinSCP ftp-asiakasohjelmisto
+# WinSCP ftp-asiakasohjelmisto jolla voidaan siirtää tiedostoja/virtuaalikoneita ftp-palvelimelta toiselle koneelle.
+
 
 ## Asentaminen
+
+![googlehaku](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/Googlehaku.png)
+
+1.Tee haku goolessa :WinSCP
+
+2.Valitse download
+
+
 Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
 
 ![WinSCP lataus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20lataus.png)
@@ -51,19 +60,32 @@ Valitaan Typical asennus.
 1.Paina Finish
 
 ## WinSCP sisäänkirjautuminen
+Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP_eUzEuA6WKd.png)
 
 | Asetus | Arvo |
 |---|---|
-1.Protocol | FTP
-2.Hostname | itftp.raisioakk.fi
-3.user name| 
-4.Password | 
+| 1 Protocol | FTP
+| 2 Hostname | itftp.raisioakk.fi
+| 3 user name| 
+| 4 Password | 
 
 ## FTP käyttöliittymä
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4.png)
+
+1.
+
+2.
+
+3.
+
+4.
+
+5. Omat tiedostot
+
+6. Ftp-tiedostot
 
 
 
