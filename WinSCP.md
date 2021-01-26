@@ -71,7 +71,7 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 | 1 Protocol | FTP
 | 2 Hostname | itftp.raisioakk.fi
 | 3 User name| itedu
-| 4 Password | 
+| 4 Password | Q2werty
 
 ## FTP käyttöliittymä
 
@@ -88,6 +88,9 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 **5.** **Omat tiedostot**
 
 **6.** **Ftp-tiedostot**
+
+**7.** **Lataus/toiminto palkki**
+
 
 
 
