@@ -92,6 +92,15 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 **7.** **Lataus/toiminto palkki**
 
 
+## Tiedostojen siirto
+
+![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/Ftp%20siirto.png)
+
+**1.** **Paina tiedostoa minkä haluat ja raahaa omiin tiedostoihin (kuva2)**
+
+
+
+
 
 
 
