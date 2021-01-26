@@ -5,7 +5,7 @@
 
 ![googlehaku](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/Googlehaku.png)
 
-**1.** **Tee haku goolessa :WinSCP**
+**1.** **Tee haku googlessa :WinSCP**
 
 **2.** **Valitse download**
 
@@ -70,7 +70,7 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 |---|---|
 | 1 Protocol | FTP
 | 2 Hostname | itftp.raisioakk.fi
-| 3 User name| 
+| 3 User name| itedu
 | 4 Password | 
 
 ## FTP käyttöliittymä
