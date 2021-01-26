@@ -5,9 +5,9 @@
 
 ![googlehaku](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/Googlehaku.png)
 
-1.Tee haku goolessa :WinSCP
+**1.** **Tee haku goolessa :WinSCP**
 
-2.Valitse download
+**2.** **Valitse download**
 
 ## Ohjelman lataus
 
@@ -15,50 +15,51 @@ Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
 
 ![WinSCP lataus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20lataus.png)
 
-1.Paina lataus painiketta.
+**1.** **Paina lataus painiketta**
 
 ## Ohjelman asentaminen
 
 ![WinSCP asennus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus1.png)
 
-1. Paina hiiren 2 nappia 
+**1.** **Paina hiiren oikeaa näppäintä**
 
-2. Valitse avaa kansiossa
+**2.** **Valitse avaa kansiossa**
+
 
 ## Asennus 
 
 ![asennus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus2.png)
 
-1.Valitse ohjelma ja paina hiiren kakkosnäppäintä
+**1.** **Valitse ohjelma ja paina hiiren kakkosnäppäintä**
 
-2.Valitse: Run as administrator
+**2.** **Valitse: Run as administrator**
 
 ## Asennuksen valinta 
 
 ![asennus](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus3.png)
 
-Valitaan Typical asennus.
+**Valitaan Typical asennus.**
 
 ## Käyttöliittymän valinta
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4n%20valinta.png)
 
 
-1.Valitse Commander asetus
-2.Valitse next
+**1.** **Valitse Commander asetus**
+**2.** **Valitse next**
 
 
 ## Install
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20asennus4.png)
 
-1.Paina Install
+**1.** **Paina Install**
 
 ## Asennuksen viimeistely
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP-5.17.9-Setup_(1).tmp_ACr4pJm82Y.png)
 
-1.Paina Finish
+**1.** **Paina Finish**
 
 ## WinSCP sisäänkirjautuminen
 Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
@@ -76,17 +77,17 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4.png)
 
-1.
+**1.**
 
-2.
+**2.**
 
-3.
+**3.**
 
-4.
+**4.**
 
-5. Omat tiedostot
+**5.** **Omat tiedostot**
 
-6. Ftp-tiedostot
+**6.** **Ftp-tiedostot**
 
 
 
