@@ -73,6 +73,8 @@ Ohjelma pyytää ensimmäisen ftp-pelvelimen tiedot:
 | 3 User name| itedu
 | 4 Password | Q2werty
 
+> :warning: **Tallenna yhteysasetukset ennen yhteydenmuodostamista**
+
 ## FTP käyttöliittymä
 
 ![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP%20k%C3%A4ytt%C3%B6liittym%C3%A4.png)
