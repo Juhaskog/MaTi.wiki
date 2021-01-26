@@ -1,7 +1,7 @@
 # WinSCP ftp-asiakasohjelmisto jolla voidaan siirtää tiedostoja/virtuaalikoneita ftp-palvelimelta toiselle koneelle.
 
 
-## Asentaminen
+## Ohjelman haku
 
 ![googlehaku](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/Googlehaku.png)
 
@@ -9,6 +9,7 @@
 
 2.Valitse download
 
+## Ohjelman lataus
 
 Ohjelma ladataan URL-osoitteesta `https://winscp.net/eng/download.php`.
 
