@@ -42,6 +42,12 @@ Valitaan Typical asennus.
 
 1.Paina Install
 
+## Asennuksen viimeistely
+
+![](https://github.com/Juhaskog/MaTi/blob/main/Docs/Pictures/WinSCP-5.17.9-Setup_(1).tmp_ACr4pJm82Y.png)
+
+1.Paina Finish
+
 ## 
 
 
