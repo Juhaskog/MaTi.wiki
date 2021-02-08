@@ -24,5 +24,11 @@ CPU on tietokoneen osa, joka suorittaa tietokoneohjelman sisältämiä konekieli
 
 Linkki: [CPU ](https://fi.wikipedia.org/wiki/Suoritin)
 
+## GPU
+
+Grafiikkasuoritin (engl. graphics processing unit, GPU, tunnetaan myös nimillä grafiikkaprosessori ja grafiikkapiiri) 
+
+Linkki: [GPU](https://fi.wikipedia.org/wiki/Grafiikkasuoritin)
+
 
 
