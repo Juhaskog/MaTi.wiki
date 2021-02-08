@@ -4,3 +4,17 @@ Tietotekniikassa prosessi on tietokoneessa ajossa oleva ohjelma.[1] Jokaisella p
 
 
 ## Linkki : [Process](https://fi.wikipedia.org/wiki/Prosessi_(tietotekniikka))
+
+
+## Säie (thread)
+
+Säikeet (Threads) ohjelmoinnissa tarkoittavat eräänlaisia miniohjelmia, jotka voidaan suorittaa samaan aikaan muiden säikeiden kanssa. 
+
+## Linkki:
+
+## Linkki 2: [Säie](http://www.cs.tut.fi/~sulo/kalvot/sulo-kalvot-4.pdf)
+
+## Suojaustasot (Privilege Ring)
+
+
+
