@@ -52,3 +52,13 @@ Näennäismuisti eli yleisemmin virtuaalimuisti mahdollistaa sen, että osa pros
 Käytännössä virtuaalimuisti tarvitsee toimiakseen virtuaaliosoitteet, mutta virtuaaliosoitteet eivät tarkoita, että järjestelmä olisi samalla virtuaalimuistijärjestelmä.
 
 Linkki: [Virtuaalimuisti](https://fi.wikipedia.org/wiki/N%C3%A4enn%C3%A4ismuisti)
+
+
+## Säikeen prioritettti/vuoronnus
+
+Vuoronnus tapahtuu varsinkin isoissa järjestelmissä usealla eri tasolla. Ylin taso, jota henkilökohtaisissa järjestelmissä ei yleensä ole tai sitä ei käytetä, on työn valinta ajoon. Työ (engl. job) tarkoittaa tässä ennalta valmisteltua ohjelman ajoa. Tällöin käyttäjä ei ohjaa ohjelman toimintaa, vaan ohjelma käynnistetään automaattisesti joko haluttuna aikana tai koneen kuormituksen sen salliessa. Ohjelman lähtötiedot annetaan työn kuvauksessa, samoin ohje siitä, minne tulokset talletetaan. Tämäntyyppisiä ohjelmia käytetään nykyään lähinnä ajastettuina ohjelmina, jolloin haluttu toiminto (esimerkiksi varmuuskopion otto massamuisteilta) halutaan tapahtuvan automaattisesti aina tiettynä aikana. Suurteholaskennassa voidaan käyttää myös kuormituksen perusteella tapahtuvaa jonon purkamista.
+
+Linkki: [Säie vuorottaminen](https://fi.wikipedia.org/wiki/Vuoronnus)
+
+Linkki: [Säie](https://www.cs.helsinki.fi/u/niklande/opetus/kj/2007/kalvot/luento05-6p.pdf)
+
