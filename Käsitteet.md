@@ -64,3 +64,7 @@ Linkki: [Säie vuorottaminen](https://fi.wikipedia.org/wiki/Vuoronnus)
 
 Linkki: [Säie](https://www.cs.helsinki.fi/u/niklande/opetus/kj/2007/kalvot/luento05-6p.pdf)
 
+## TIETOKONE 
+
+[tietokone perusteet](https://tietokoneen-toiminnan-perusteet.mooc.fi/luku-1/1-mika-on-tietokone)
+
