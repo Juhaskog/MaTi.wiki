@@ -38,3 +38,17 @@ Yleisesti moniytimelliset prosessorit ovat tehokkaampia kuin yksiytimelliset pro
 Linkki: [MoniYtimellisyys](https://fi.wikipedia.org/wiki/Moniytimellisyys_(tietotekniikka))
 
 
+## Keskusmuisti (RAM)
+
+Keskusmuisti eli käyttömuisti on tietokoneen muistia, jonne suoritettavat ohjelmat ladataan näiden suorituksen ajaksi. Tietokoneen suoritin ei voi suoraan käyttää muun tyyppistä muistia ohjelmien suoritukseen (paitsi suorittimen sisäistä välimuistia) josta johtuen ohjelmat on ladattava keskusmuistiin.
+
+Linkki: [RAM](https://fi.wikipedia.org/wiki/Keskusmuisti)
+
+
+## Virtuaalimuisti
+
+Näennäismuisti eli yleisemmin virtuaalimuisti mahdollistaa sen, että osa prosessin muistista voi olla keskusmuistin asemasta massamuistilaitteessa.
+
+Käytännössä virtuaalimuisti tarvitsee toimiakseen virtuaaliosoitteet, mutta virtuaaliosoitteet eivät tarkoita, että järjestelmä olisi samalla virtuaalimuistijärjestelmä.
+
+Linkki: [Virtuaalimuisti](https://fi.wikipedia.org/wiki/N%C3%A4enn%C3%A4ismuisti)
