@@ -16,6 +16,8 @@ Säikeet (Threads) ohjelmoinnissa tarkoittavat eräänlaisia miniohjelmia, jotka
 
 ## Suojaustasot (Privilege Ring)
 
+Tietojenkäsittelytieteessä suojausalueet,joita usein kutsutaan suojausrenkaiksi, ovat mekanismeja, jotka suojaavat tietoja ja toimintoja vioilta (parantamalla vikasietoisuutta) ja haitalliselta käyttäytymiseltä
+
 Linkki: [Suojaustasot](https://en.wikipedia.org/wiki/Protection_ring)
 
 ## CPU
