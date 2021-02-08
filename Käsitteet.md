@@ -16,5 +16,13 @@ Säikeet (Threads) ohjelmoinnissa tarkoittavat eräänlaisia miniohjelmia, jotka
 
 ## Suojaustasot (Privilege Ring)
 
+Linkki: [Suojaustasot](https://en.wikipedia.org/wiki/Protection_ring)
+
+## CPU
+
+CPU on tietokoneen osa, joka suorittaa tietokoneohjelman sisältämiä konekielisiä käskyjä. Se on tietokoneen keskeisimpiä osia.
+
+Linkki: [CPU ](https://fi.wikipedia.org/wiki/Suoritin)
+
 
 
