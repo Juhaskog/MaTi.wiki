@@ -31,4 +31,10 @@ Grafiikkasuoritin (engl. graphics processing unit, GPU, tunnetaan myös nimillä
 Linkki: [GPU](https://fi.wikipedia.org/wiki/Grafiikkasuoritin)
 
 
+## Ydin (Core)
+
+Yleisesti moniytimelliset prosessorit ovat tehokkaampia kuin yksiytimelliset prosessorit, sillä ne voivat suorittaa useita ohjelmia rinnakkain, suoritinytimien määrästä riippuen. Tietyn ohjelman käyttöön saatava suorituskyky ei kuitenkaan riipu pelkästään ytimien lukumäärästä: jos ohjelma on suunniteltu toimimaan tehokkaasti vain yhdellä ytimellä se on hitaampi tilanteessa, jossa tietyn arkkitehtuurin prosessori on moniytiminen ja käy alhaisella kellotaajuudella kuin tilanteessa, jossa rakenteeltaan samanlainen yksiytiminen prosessori toimii korkealla kellotaajuudella.
+
+Linkki: [MoniYtimellisyys](https://fi.wikipedia.org/wiki/Moniytimellisyys_(tietotekniikka))
+
 
